@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Students</title>
+</head>
+<body>
+
+<nav>
+    <div>Event Registration System</div>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="students.html">Students</a>
+        <a href="events.html">Events</a>
+        <a href="registrations.html">Register</a>
+        <a href="details.html">Details</a>
+    </div>
+</nav>
+
+<div>
+    <h1>Add Student</h1>
+
+    <div>
+        <form id="studentform">
+            <input id="fname" placeholder="First Name" required>
+            <input id="lname" placeholder="Last Name" required>
+
+            <select id="department" required>
+                <option value="">Select Department</option>
+                <option>Computer Science</option>
+                <option>Engineering</option>
+                <option>Business</option>
+                <option>Design</option>
+                <option>Mathematics</option>
+            </select>
+
+            <input type="text" id="studentId" readonly placeholder="Student ID">
+
+            <button id="submitbtn" type="submit">Add Student</button>
+        </form>
+
+        <div id="message"></div>
+        <div id="studentsList"></div>
+    </div>
+</div>
+
+<script src="StudentsScript.js"></script>
+
+</body>
+</html>
